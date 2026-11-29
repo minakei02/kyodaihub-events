@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-11-28T02:53:14.090Z",
+ "generatedAt": "2026-11-29T01:29:44.096Z",
  "source": "https://www.kyoto-u.ac.jp/ja/event",
  "events": [
   {
@@ -48,30 +48,6 @@
     {
      "thumbnail": "images/ku-2026-10-02/dba9755b8d-thumb.webp",
      "image": "images/ku-2026-10-02/dba9755b8d-cover.webp"
-    }
-   ]
-  },
-  {
-   "id": "ku-2026-10-01",
-   "title": "第47回京都大学地球環境フォーラム「カーボンニュートラルを実現する：京都議定書から30年」",
-   "startDate": "2026-11-28",
-   "endDate": "2026-11-28",
-   "location": "吉田キャンパス",
-   "category": "研究・シンポジウム",
-   "sourceTag": "研究",
-   "organizer": "地球環境学堂/学舎",
-   "description": "",
-   "sections": [
-    {
-     "title": "開催概要",
-     "text": "■ 開催日\n2026年11月28日 土曜日\n\n■ 対象\n在学生の方、一般・地域の方、企業・研究者の方\n\n■ 申し込み\n要申し込み"
-    }
-   ],
-   "externalUrl": "https://www.ges.kyoto-u.ac.jp/activities/global-environmental-forum",
-   "images": [
-    {
-     "thumbnail": "images/ku-2026-10-01/174f476676-thumb.webp",
-     "image": "images/ku-2026-10-01/174f476676-cover.webp"
     }
    ]
   },
