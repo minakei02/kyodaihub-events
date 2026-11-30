@@ -1,32 +1,8 @@
 {
  "version": 1,
- "generatedAt": "2026-11-29T01:29:44.096Z",
+ "generatedAt": "2026-11-30T02:06:21.919Z",
  "source": "https://www.kyoto-u.ac.jp/ja/event",
  "events": [
-  {
-   "id": "ku-2026-08-28",
-   "title": "総合博物館特別展 京都大学化学研究所創立100周年記念「京都の化学 化研の歴史」",
-   "startDate": "2026-10-07",
-   "endDate": "2026-11-29",
-   "location": "吉田キャンパス",
-   "category": "展示・イベント",
-   "sourceTag": "社会連携",
-   "organizer": "総合博物館・化学研究所",
-   "description": "",
-   "sections": [
-    {
-     "title": "開催概要",
-     "text": "■ 開催日\n2026年10月07日 水曜日〜11月29日 日曜日\n\n■ 対象\n在学生の方、一般・地域の方、企業・研究者の方\n\n■ 申し込み\n不要"
-    }
-   ],
-   "externalUrl": "https://www.museum.kyoto-u.ac.jp/special/20261007/",
-   "images": [
-    {
-     "thumbnail": "images/ku-2026-08-28/af52e64d11-thumb.webp",
-     "image": "images/ku-2026-08-28/af52e64d11-cover.webp"
-    }
-   ]
-  },
   {
    "id": "ku-2026-10-02",
    "title": "総合博物館特別展 伊谷純一郎生誕百年記念「野生の眼、野生の心 自然の探究者 伊谷純一郎」",
