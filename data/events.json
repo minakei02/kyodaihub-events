@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-01T09:29:56.419Z",
+ "generatedAt": "2026-12-02T16:19:42.933Z",
  "source": "https://www.kyoto-u.ac.jp/ja/event",
  "events": [
   {
@@ -44,61 +44,6 @@
     }
    ],
    "externalUrl": "https://zero-emission.iae.kyoto-u.ac.jp/summary/sympo/zesympo2026/",
-   "images": []
-  },
-  {
-   "id": "ku-2026-11-06-0",
-   "title": "第44回 はんなり京都嶋臺塾「気候変動のなかの若者」",
-   "startDate": "2026-12-01",
-   "endDate": "2026-12-01",
-   "location": "その他の地域",
-   "category": "講座・見学会",
-   "sourceTag": "公開講座",
-   "organizer": "地球環境学堂/学舎",
-   "description": "",
-   "sections": [
-    {
-     "title": "開催概要",
-     "text": "■ 開催日\n2026年12月01日 火曜日\n\n■ 対象\n一般・地域の方\n\n■ 申し込み\n要申し込み"
-    }
-   ],
-   "externalUrl": "https://www.ges.kyoto-u.ac.jp/activities/shimadai-juku",
-   "images": [
-    {
-     "thumbnail": "images/ku-2026-11-06-0/1726c44c07-thumb.webp",
-     "image": "images/ku-2026-11-06-0/1726c44c07-cover.webp"
-    }
-   ]
-  },
-  {
-   "id": "ku-2026-10-19",
-   "title": "京都大学経済研究所シンポジウム「気候変動研究の新たな地平 －COP31の成果と課題ー」",
-   "startDate": "2026-12-01",
-   "endDate": "2026-12-01",
-   "location": "吉田キャンパス",
-   "category": "研究・シンポジウム",
-   "sourceTag": "研究",
-   "organizer": "経済研究所",
-   "description": "経済研究所では、シンポジウム「気候変動研究の新たな地平 －COP31 の成果と課題ー」を開催します。\n\n本シンポジウムでは、2026年11月に開催される国連気候変動枠組条約第31回締約国会議（COP31）の報告および検討課題等についてのパネルディスカッションを行います。\n\n皆さまのご参加をお待ちしています。",
-   "sections": [
-    {
-     "title": "開催概要",
-     "text": "■ 開催日\n2026年12月01日 火曜日\n\n■ 時間\n14時00分～17時00分\n\n■ 対象\n在学生の方、一般・地域の方、企業・研究者の方\n\n■ 申し込み\n要申し込み"
-    },
-    {
-     "title": "基本情報",
-     "text": "■ 開催地\n・吉田キャンパス\n経済研究所北館1階 N101・N102講義室（本部・西部構内マップ［19］）\n\n■ 対象\n・在学生の方\n・一般・地域の方\n・企業・研究者の方\nどなたでも参加いただけます。\n\n■ 定員\n50名\n\n■ 参加費\n無料"
-    },
-    {
-     "title": "イベント内容",
-     "text": "詳細は、以下のファイルをご覧ください。\n京都大学経済研究所シンポジウム「気候変動研究の新たな地平 －COP31 の成果と課題－」"
-    },
-    {
-     "title": "申し込み",
-     "text": "■ 申し込み方法\n以下リンクよりお申し込みください。\nCAPS主催シンポジウム「気候変動研究の新たな地平 ─ COP31の成果と課題 ─」を開催します | 京都大学経済研究所先端政策分析研究センター（CAPS）\n\n■ 申し込み締切日\n定員になり次第、締め切ります。"
-    }
-   ],
-   "externalUrl": "https://www.kyoto-u.ac.jp/ja/event/2026-10-19",
    "images": []
   },
   {
@@ -586,7 +531,7 @@
   },
   {
    "id": "ku-2026-12-01",
-   "title": "京都大学×フロリダ大学 科学技術合同シンポジウム2027「量子科学とAI の最先端」Frontiers of Quantum Computing & Artificial Intelligence",
+   "title": "京都大学×フロリダ大学 科学技術合同シンポジウム2026「量子科学とAI の最先端」Frontiers of Quantum Computing & Artificial Intelligence",
    "startDate": "2026-12-16",
    "endDate": "2026-12-17",
    "location": "吉田キャンパス・桂キャンパス",
