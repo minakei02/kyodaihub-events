@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-08T06:51:09.682Z",
+ "generatedAt": "2026-12-09T04:58:03.396Z",
  "source": "https://www.kyoto-u.ac.jp/ja/event",
  "events": [
   {
@@ -412,6 +412,44 @@
      "image": "images/ku-2026-11-18/4e6b2ebcdc-cover.webp"
     }
    ]
+  },
+  {
+   "id": "ku-2026-12-09",
+   "title": "京都葵の会第227回例会",
+   "startDate": "2027-01-09",
+   "endDate": "2027-01-09",
+   "location": "その他の地域",
+   "category": "同窓会・卒業生",
+   "sourceTag": "同窓会",
+   "organizer": "成長戦略本部",
+   "description": "",
+   "sections": [
+    {
+     "title": "開催概要",
+     "text": "■ 開催日\n2027年01月09日 土曜日\n\n■ 対象\n卒業生の方\n\n■ 申し込み\n要申し込み"
+    }
+   ],
+   "externalUrl": "https://hp.alumni.kyoto-u.ac.jp/alumni_news/kyotoaoi20270109/",
+   "images": []
+  },
+  {
+   "id": "ku-2026-12-08",
+   "title": "学術情報メディアセンターセミナー「ネットワーク機器を実現する技術」",
+   "startDate": "2027-01-19",
+   "endDate": "2027-01-19",
+   "location": "吉田キャンパス・オンライン",
+   "category": "研究・シンポジウム",
+   "sourceTag": "研究",
+   "organizer": "学術情報メディアセンター",
+   "description": "",
+   "sections": [
+    {
+     "title": "開催概要",
+     "text": "■ 開催日\n2027年01月19日 火曜日\n\n■ 対象\n在学生の方、企業・研究者の方\n\n■ 申し込み\n要申し込み"
+    }
+   ],
+   "externalUrl": "https://www.media.kyoto-u.ac.jp/accms_web/event/3685.html",
+   "images": []
   },
   {
    "id": "ku-2026-11-13",
