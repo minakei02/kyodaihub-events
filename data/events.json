@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-09T04:58:03.396Z",
+ "generatedAt": "2026-12-11T10:31:09.947Z",
  "source": "https://www.kyoto-u.ac.jp/ja/event",
  "events": [
   {
@@ -24,30 +24,6 @@
     {
      "thumbnail": "images/ku-2026-10-02/dba9755b8d-thumb.webp",
      "image": "images/ku-2026-10-02/dba9755b8d-cover.webp"
-    }
-   ]
-  },
-  {
-   "id": "ku-2026-11-16",
-   "title": "特別公開講座シリーズ第2回「医療におけるマインドフルネス〜激動の世界における癒しと変容の力〜」",
-   "startDate": "2026-12-09",
-   "endDate": "2026-12-09",
-   "location": "吉田キャンパス・オンライン",
-   "category": "講座・見学会",
-   "sourceTag": "公開講座",
-   "organizer": "医学部附属病院",
-   "description": "",
-   "sections": [
-    {
-     "title": "開催概要",
-     "text": "■ 開催日\n2026年12月09日 水曜日\n\n■ 対象\n在学生の方、一般・地域の方、企業・研究者の方\n\n■ 申し込み\n要申し込み"
-    }
-   ],
-   "externalUrl": "https://www.kuhp.kyoto-u.ac.jp/info/20261106.html",
-   "images": [
-    {
-     "thumbnail": "images/ku-2026-11-16/184c8d38ca-thumb.webp",
-     "image": "images/ku-2026-11-16/184c8d38ca-cover.webp"
     }
    ]
   },
@@ -561,6 +537,30 @@
    ],
    "externalUrl": "https://www.kyoto-u.ac.jp/ja/event/2026-10-28",
    "images": []
+  },
+  {
+   "id": "ku-2026-12-11",
+   "title": "京都大学 ワールドキャンサーデー2027",
+   "startDate": "2027-02-04",
+   "endDate": "2027-02-04",
+   "location": "オンライン",
+   "category": "研究・シンポジウム",
+   "sourceTag": "研究",
+   "organizer": "医学部附属病院・成長戦略本部",
+   "description": "",
+   "sections": [
+    {
+     "title": "開催概要",
+     "text": "■ 開催日\n2027年02月04日 木曜日\n\n■ 対象\n一般・地域の方、企業・研究者の方\n\n■ 申し込み\n要申し込み"
+    }
+   ],
+   "externalUrl": "https://iac.kyoto-u.ac.jp/event/ev01-86/",
+   "images": [
+    {
+     "thumbnail": "images/ku-2026-12-11/e72cbf77ce-thumb.webp",
+     "image": "images/ku-2026-12-11/e72cbf77ce-cover.webp"
+    }
+   ]
   },
   {
    "id": "ku-2026-11-30",
