@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-17T23:46:29.216Z",
+ "generatedAt": "2026-12-18T23:49:29.389Z",
  "source": "https://www.kyoto-u.ac.jp/ja/event",
  "events": [
   {
@@ -240,6 +240,30 @@
    ],
    "externalUrl": "https://hp.alumni.kyoto-u.ac.jp/alumni_news/kyotoaoi20270109/",
    "images": []
+  },
+  {
+   "id": "ku-2026-12-18",
+   "title": "総合生存学館・地球環境学堂共同セミナー：Decarbonising the Automotive Sector: Industry Strategies and Policy Credibility",
+   "startDate": "2027-01-12",
+   "endDate": "2027-01-12",
+   "location": "吉田キャンパス・オンライン",
+   "category": "研究・シンポジウム",
+   "sourceTag": "研究",
+   "organizer": "総合生存学館（思修館）・地球環境学堂/学舎",
+   "description": "",
+   "sections": [
+    {
+     "title": "開催概要",
+     "text": "■ 開催日\n2027年01月12日 火曜日\n\n■ 対象\n在学生の方、一般・地域の方、企業・研究者の方\n\n■ 申し込み\n要申し込み"
+    }
+   ],
+   "externalUrl": "https://www.gsais.kyoto-u.ac.jp/news/new/2026/12/16/20270112event/",
+   "images": [
+    {
+     "thumbnail": "images/ku-2026-12-18/1f25e56d4b-thumb.webp",
+     "image": "images/ku-2026-12-18/1f25e56d4b-cover.webp"
+    }
+   ]
   },
   {
    "id": "ku-2026-11-06",
