@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-18T23:49:29.389Z",
+ "generatedAt": "2026-12-19T23:17:36.228Z",
  "source": "https://www.kyoto-u.ac.jp/ja/event",
  "events": [
   {
@@ -26,25 +26,6 @@
      "image": "images/ku-2026-10-02/dba9755b8d-cover.webp"
     }
    ]
-  },
-  {
-   "id": "ku-2026-10-07-1",
-   "title": "令和8年度 京都大学地球物理学教室同窓会「京大知球会」関東支部総会・講演会",
-   "startDate": "2026-12-19",
-   "endDate": "2026-12-19",
-   "location": "オンライン",
-   "category": "同窓会・卒業生",
-   "sourceTag": "同窓会",
-   "organizer": "成長戦略本部",
-   "description": "",
-   "sections": [
-    {
-     "title": "開催概要",
-     "text": "■ 開催日\n2026年12月19日 土曜日\n\n■ 対象\n卒業生の方\n\n■ 申し込み\n要申し込み"
-    }
-   ],
-   "externalUrl": "https://hp.alumni.kyoto-u.ac.jp/alumni_news/20261219/",
-   "images": []
   },
   {
    "id": "ku-2026-09-30-0",
