@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-19T23:17:36.228Z",
+ "generatedAt": "2026-12-22T02:18:19.827Z",
  "source": "https://www.kyoto-u.ac.jp/ja/event",
  "events": [
   {
@@ -598,6 +598,30 @@
    ],
    "externalUrl": "https://www.kyoto-u.ac.jp/ja/event/2026-11-26",
    "images": []
+  },
+  {
+   "id": "ku-2026-12-21",
+   "title": "K3 Symposium 2027 – Fostering Scientific Exchange and Collaboration between KAIST, Kumamoto University and Kyoto University",
+   "startDate": "2027-02-18",
+   "endDate": "2027-02-20",
+   "location": "吉田キャンパス",
+   "category": "研究・シンポジウム",
+   "sourceTag": "研究",
+   "organizer": "ヒト生物学高等研究拠点",
+   "description": "",
+   "sections": [
+    {
+     "title": "開催概要",
+     "text": "■ 開催日\n2027年02月18日 木曜日〜02月20日 土曜日\n\n■ 対象\n在学生の方、企業・研究者の方\n\n■ 申し込み\n要申し込み"
+    }
+   ],
+   "externalUrl": "https://ashbi.kyoto-u.ac.jp/ja/event/event-symposium/24242/",
+   "images": [
+    {
+     "thumbnail": "images/ku-2026-12-21/51b2c2424d-thumb.webp",
+     "image": "images/ku-2026-12-21/51b2c2424d-cover.webp"
+    }
+   ]
   },
   {
    "id": "ku-2026-12-04",
