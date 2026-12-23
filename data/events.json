@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-22T02:18:19.827Z",
+ "generatedAt": "2026-12-23T00:38:35.572Z",
  "source": "https://www.kyoto-u.ac.jp/ja/event",
  "events": [
   {
@@ -300,6 +300,38 @@
    ],
    "externalUrl": "https://www.media.kyoto-u.ac.jp/accms_web/event/3685.html",
    "images": []
+  },
+  {
+   "id": "ku-2026-12-23",
+   "title": "農学研究科附属国際食料システム研究センター講演会「Food Systems-International collaboration and global south-」",
+   "startDate": "2027-01-20",
+   "endDate": "2027-01-20",
+   "location": "吉田キャンパス",
+   "category": "研究・シンポジウム",
+   "sourceTag": "研究",
+   "organizer": "農学部・農学研究科",
+   "description": "農学研究科は、人口増加や気候変動、低下する日本の食料自給率などの食料課題を解決するため、生産から消費・政策までを統合的に捉える新組織「国際食料システム研究センター（Global Food Systems Research Center）」を2027年4月に設置します。京都から世界へ、食料問題の解決策を届ける。多様な研究と企業連携で、成果を社会へ届ける新たな挑戦が始まります。\n\nこのたび、新センターの設置に先立ち、国際連携とグローバルサウスをテーマとした講演会および企画展示を開催します。国連食糧農業機関（FAO）や海外の提携大学からトップリーダーを招き、今後の食料安全保障や分野横断的な国際共同研究の可能性について議論します。また、当日は、同センターの全体像をまとめた資料に加え、センターの内部組織として新たなスタートをきる「農場」、「牧場」、「植物ゲノム研究施設」の3施設の研究資料の一部を公開する企画展示を実施します。\n\n企業・研究機関の皆さま、報道関係者、学内教職員・学生、一般の方まで、どなたでも無料で参加いただけます。事前申し込みは不要ですので、ぜひお気軽にご来場ください。",
+   "sections": [
+    {
+     "title": "開催概要",
+     "text": "■ 開催日\n2027年01月20日 水曜日\n\n■ 時間\n12時00分～17時00分\n\n■ 対象\n在学生の方、一般・地域の方、企業・研究者の方\n\n■ 申し込み\n不要"
+    },
+    {
+     "title": "基本情報",
+     "text": "■ 開催地\n・吉田キャンパス\n講演会：北部総合教育研究棟 益川ホール（北部構内マップ［13］）\n企画展示：旧演習林事務室ラウンジ（北部構内マップ［15］）\n\n■ 対象\n・在学生の方\n・一般・地域の方\n・企業・研究者の方\n企業・研究機関関係者、報道関係者、学内教職員・学生、一般の方\n\n■ 参加費\n無料"
+    },
+    {
+     "title": "イベント内容",
+     "text": "■ 講演会（13時30分～15時30分）\n\n■ 言語\n英語（English）\n\n■ プログラム・登壇者\n・\n木岡 紀幸（京都大学農学研究科教授）\n「国際食料システム研究センターの紹介」\n\n・\nDr. Maximo Torero（国連食糧農業機関（FAO） Chief Economist）\n「Global food security over the next decade: risks, resilience and volatility」\n\n・\nProf. Adegbola Adesogan（フロリダ大学 Director, Global Food Systems Institute (IFAS)）\n「Breaking Silos, Multiplying Impact: The Transformative Power of Transdisciplinary Collaboration」\n\n・\nDr. Donludee Jaisut（カセサート大学 Assistant to the President for International Affairs）\n「Shaping the Future of Kasetsart-Kyoto University Academic Collaboration in a Rapidly Changing World: Advancing Sustainable Systems and Master's Double Degree Pathways」\n\n■ 企画展示（12時00分～17時00分）\n\n■ 言語\n日本語\n\n■ 参加施設\n農場、牧場、植物ゲノム研究施設"
+    }
+   ],
+   "externalUrl": "https://www.kyoto-u.ac.jp/ja/event/2026-12-23",
+   "images": [
+    {
+     "thumbnail": "images/ku-2026-12-23/09db374d68-thumb.webp",
+     "image": "images/ku-2026-12-23/09db374d68-cover.webp"
+    }
+   ]
   },
   {
    "id": "ku-2026-11-13",
