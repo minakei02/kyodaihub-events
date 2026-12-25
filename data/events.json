@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-24T00:39:03.208Z",
+ "generatedAt": "2026-12-25T00:33:33.610Z",
  "source": "https://www.kyoto-u.ac.jp/ja/event",
  "events": [
   {
@@ -334,6 +334,34 @@
    ]
   },
   {
+   "id": "ku-2026-12-24-1",
+   "title": "2027年4月設置予定 農学研究科 国際食料システム研究センター（農場・牧場・植物ゲノム研究施設）紹介展示",
+   "startDate": "2027-01-23",
+   "endDate": "2027-01-24",
+   "location": "吉田キャンパス",
+   "category": "展示・イベント",
+   "sourceTag": "社会連携",
+   "organizer": "農学部・農学研究科",
+   "description": "農学研究科は、人口増加や気候変動、低下する日本の食料自給率などの食料課題を解決するため、生産から消費・政策までを統合的に捉える新組織「国際食料システム研究センター（Global Food Systems Research Center）」を2027年4月に設置します。京都から世界へ、食料問題の解決策を届ける。多様な研究と企業連携で、成果を社会へ届ける新たな挑戦が始まります。\n\nこのたび、新センターの設置に先立ち、同センターを紹介する紹介展示を開催します。会場では、センターの全体像をまとめた資料に加え、内部組織として新たなスタートを切る「農場」、「牧場」、「植物ゲノム研究施設」の3施設の研究資料の一部を公開します。\n\n企業・研究機関の皆さま、報道関係者、学内教職員・学生、一般の方まで、どなたでも無料でご覧いただけます。事前申し込みは不要ですので、ぜひお気軽にご来場ください。",
+   "sections": [
+    {
+     "title": "開催概要",
+     "text": "■ 開催日\n2027年01月23日 土曜日〜01月24日 日曜日\n\n■ 時間\n1月23日（土曜日）：10時00分～17時00分\n1月24日（日曜日）：10時00分～15時00分\n\n■ 対象\n在学生の方、一般・地域の方、企業・研究者の方\n\n■ 申し込み\n不要"
+    },
+    {
+     "title": "基本情報",
+     "text": "■ 開催地\n・吉田キャンパス\n旧演習林事務室 ラウンジ（北部構内マップ［15］）\n\n■ 対象\n・在学生の方\n・一般・地域の方\n・企業・研究者の方\n企業・研究機関関係者、報道関係者、本学教職員・学生、一般の方\n\n■ 参加費\n無料"
+    }
+   ],
+   "externalUrl": "https://www.kyoto-u.ac.jp/ja/event/2026-12-24-1",
+   "images": [
+    {
+     "thumbnail": "images/ku-2026-12-24-1/f8892db6c4-thumb.webp",
+     "image": "images/ku-2026-12-24-1/f8892db6c4-cover.webp"
+    }
+   ]
+  },
+  {
    "id": "ku-2026-11-13",
    "title": "下鴨休影荘（湯川秀樹博士旧宅）特別公開",
    "startDate": "2027-01-23",
@@ -366,6 +394,30 @@
     {
      "thumbnail": "images/ku-2026-11-13/ac37bb2042-thumb.webp",
      "image": "images/ku-2026-11-13/ac37bb2042-cover.webp"
+    }
+   ]
+  },
+  {
+   "id": "ku-2026-12-24",
+   "title": "ワークショップ「Biology Meets computation, AI, and mathematics」",
+   "startDate": "2027-01-25",
+   "endDate": "2027-01-25",
+   "location": "吉田キャンパス",
+   "category": "研究・シンポジウム",
+   "sourceTag": "研究",
+   "organizer": "ヒト生物学高等研究拠点",
+   "description": "",
+   "sections": [
+    {
+     "title": "開催概要",
+     "text": "■ 開催日\n2027年01月25日 月曜日\n\n■ 対象\n在学生の方、企業・研究者の方\n\n■ 申し込み\n要申し込み"
+    }
+   ],
+   "externalUrl": "https://ashbi.kyoto-u.ac.jp/ja/event/event-workshop/23812/",
+   "images": [
+    {
+     "thumbnail": "images/ku-2026-12-24/abd6caf4c0-thumb.webp",
+     "image": "images/ku-2026-12-24/abd6caf4c0-cover.webp"
     }
    ]
   },
@@ -669,6 +721,25 @@
     }
    ],
    "externalUrl": "https://www.kyoto-u.ac.jp/ja/event/2026-11-26",
+   "images": []
+  },
+  {
+   "id": "ku-2026-12-24-0",
+   "title": "農業経営情報会計・経営管理講習会（令和8年度 第89回「京都大学 食と農のマネジメント・セミナー」第1クラス） 短期集中講義形式による経営管理技術の高度化と実践 －農業経営の改善を目指して－",
+   "startDate": "2027-02-14",
+   "endDate": "2027-02-15",
+   "location": "吉田キャンパス",
+   "category": "講座・見学会",
+   "sourceTag": "公開講座",
+   "organizer": "農学部・農学研究科",
+   "description": "",
+   "sections": [
+    {
+     "title": "開催概要",
+     "text": "■ 開催日\n2027年02月14日 日曜日〜02月15日 月曜日\n\n■ 対象\n在学生の方、一般・地域の方、企業・研究者の方\n\n■ 申し込み\n要申し込み"
+    }
+   ],
+   "externalUrl": "https://www.kais.kyoto-u.ac.jp/japanese/2026/12/21/seminar/",
    "images": []
   },
   {
