@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-26T00:24:28.532Z",
+ "generatedAt": "2026-12-26T23:53:49.080Z",
  "source": "https://www.kyoto-u.ac.jp/ja/event",
  "events": [
   {
@@ -24,30 +24,6 @@
     {
      "thumbnail": "images/ku-2026-10-02/dba9755b8d-thumb.webp",
      "image": "images/ku-2026-10-02/dba9755b8d-cover.webp"
-    }
-   ]
-  },
-  {
-   "id": "ku-2026-11-18",
-   "title": "分野横断ワークショップ「生き抜く力、適応力」",
-   "startDate": "2026-12-26",
-   "endDate": "2026-12-26",
-   "location": "吉田キャンパス",
-   "category": "研究・シンポジウム",
-   "sourceTag": "研究",
-   "organizer": "総合研究推進本部",
-   "description": "",
-   "sections": [
-    {
-     "title": "開催概要",
-     "text": "■ 開催日\n2026年12月26日 土曜日\n\n■ 対象\n在学生の方、一般・地域の方、企業・研究者の方\n\n■ 申し込み\n要申し込み"
-    }
-   ],
-   "externalUrl": "https://ku.research.kyoto-u.ac.jp/workshop/w149/",
-   "images": [
-    {
-     "thumbnail": "images/ku-2026-11-18/4e6b2ebcdc-thumb.webp",
-     "image": "images/ku-2026-11-18/4e6b2ebcdc-cover.webp"
     }
    ]
   },
