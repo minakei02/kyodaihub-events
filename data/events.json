@@ -1,32 +1,8 @@
 {
  "version": 1,
- "generatedAt": "2026-12-26T23:53:49.080Z",
+ "generatedAt": "2026-12-28T00:08:14.660Z",
  "source": "https://www.kyoto-u.ac.jp/ja/event",
  "events": [
-  {
-   "id": "ku-2026-10-02",
-   "title": "総合博物館特別展 伊谷純一郎生誕百年記念「野生の眼、野生の心 自然の探究者 伊谷純一郎」",
-   "startDate": "2026-11-04",
-   "endDate": "2026-12-27",
-   "location": "吉田キャンパス",
-   "category": "展示・イベント",
-   "sourceTag": "社会連携",
-   "organizer": "総合博物館",
-   "description": "",
-   "sections": [
-    {
-     "title": "開催概要",
-     "text": "■ 開催日\n2026年11月04日 水曜日〜12月27日 日曜日\n\n■ 対象\n在学生の方、卒業生の方、一般・地域の方\n\n■ 申し込み\n不要"
-    }
-   ],
-   "externalUrl": "https://www.museum.kyoto-u.ac.jp/special/20261104",
-   "images": [
-    {
-     "thumbnail": "images/ku-2026-10-02/dba9755b8d-thumb.webp",
-     "image": "images/ku-2026-10-02/dba9755b8d-cover.webp"
-    }
-   ]
-  },
   {
    "id": "ku-2026-11-11",
    "title": "京都大学経済安全保障クラスター（第1期プログラム）",
